@@ -29,6 +29,9 @@ export interface FormState {
   message: string;
   errors: Record<string, string>;
   isValidating: boolean;
+  mode: "hide" | "extract";
+  extractedMessage: string | null;
+  capacityError: string | null;
 }
 
 export const algorithmConfig: Record<string, Algorithm> = {
